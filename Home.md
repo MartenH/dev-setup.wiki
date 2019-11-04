@@ -1,5 +1,5 @@
 Welcome to the dev-setup wiki!
 
-[git](./docs/git.md)
+[git](docs/git.md)
 
 
