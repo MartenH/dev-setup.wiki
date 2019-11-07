@@ -1,7 +1,16 @@
 # MSYS2
 
+Start the *msys2.exe*. By default the terminal emulator used is mintty, so you can right click in window and get up the options to customize the terminal. You could of course also invoke bash from another terminal emulator such as conemu etc.
+
+## Configuring
+
+When *msys2.exe* is run by default the login shell is bash. It also strips the path coming from windows to a bare minimum, This means that you could add *things* to 
+* /etc/profile
+* /etc/bash.bashrc
+* ~/.bash_profile
 
 
+When starding 
 
 
 ## ssh 
