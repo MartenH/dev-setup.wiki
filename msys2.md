@@ -21,12 +21,12 @@ Assuming that we don't care so much about the minor versions, install at /c/Pyth
 
 ```bash
 cp /c/Python3/python.exe /c/Python3/python3.exe
-echo "export PATH=$PATH:/c/Python27:/c/Python27/Scripts:/c/Python3:/c/Python3/Scripts" >> ~/.bash_profile
+echo 'export PATH=$PATH:/c/Python27:/c/Python27/Scripts:/c/Python3:/c/Python3/Scripts' >> ~/.bash_profile
 ```
 ## Git
 
 ```bash
-echo "export PATH=$PATH:/c/devtools/Git/bin" >> ~/.bash_profile
+echo 'export PATH=$PATH:/c/devtools/Git/bin' >> ~/.bash_profile
 ```
 
 ## ssh 
