@@ -10,8 +10,24 @@ When *msys2.exe* is run by default the login shell is bash. It also strips the p
 * ~/.bash_profile
 
 
-When starding 
+When starting 
 
+## Python
+
+On windows I use the windows tools instead of the msys2 ones, for performance reasons.
+I also want to have python2 and python3 installed at the same time. 
+
+Assuming that we don't care so much about the minor versions, install at /c/Python27 and /c/Python3/
+
+```bash
+cp /c/Python3/python.exe /c/Python3/python3.exe
+echo "export PATH=$PATH:/c/Python27:/c/Python27/Scripts:/c/Python3:/c/Python3/Scripts" >> ~/.bash_profile
+```
+## Git
+
+```bash
+echo "export PATH=$PATH:/c/devtools/Git/bin" >> ~/.bash_profile
+```
 
 ## ssh 
 
